@@ -30,8 +30,6 @@
     - https://pub.flutter-io.cn/packages/sliding_up_panel
 - **cached_network_image: ^2.0.0（网络图片缓存库）**
     - https://pub.flutter-io.cn/packages/cached_network_image
-- **w_popup_menu: ^0.3.1（长按弹框库）**
-    - https://github.com/fluttercandies/w_popup_menu
   
 ### 分包结构
 ![](images/01.png)
