@@ -1,5 +1,3 @@
-## CSDN App Flutter技术栈
-
 ### 开发工具
 - **IDEA**
 - **AndroidStudio**
