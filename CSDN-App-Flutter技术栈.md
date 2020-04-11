@@ -28,6 +28,15 @@
     - https://pub.flutter-io.cn/packages/sliding_up_panel
 - **cached_network_image: ^2.0.0（网络图片缓存库）**
     - https://pub.flutter-io.cn/packages/cached_network_image
+
+### 待加入的三方库
+
+- 路由组件
+- 本地存储组件
+- 数据上报组件
+- 异常上报组件
+- Webview
+
   
 ### 分包结构
 ![](images/01.png)
