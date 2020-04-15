@@ -28,7 +28,8 @@
     - https://pub.flutter-io.cn/packages/sliding_up_panel
 - **cached_network_image: ^2.0.0（网络图片缓存库）**
     - https://pub.flutter-io.cn/packages/cached_network_image
-
+- **crypto: ^2.1.3（签名算法库）**
+    - https://pub.flutter-io.cn/packages/crypto#-installing-tab-
 ### 待加入的三方库
 
 - 路由组件
